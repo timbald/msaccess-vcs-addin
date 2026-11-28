@@ -27,6 +27,12 @@ Private Declare PtrSafe Function SetForegroundWindow Lib "user32" (ByVal hwnd As
 Private Const ModuleName = "modVCSUtility"
 
 
+' Local build only, not for upstream: shown after the version number on the forms so
+' this build can be told from the official release. Never part of GetVCSVersion, which
+' is written to source files and compared.
+Public Const LOCAL_BUILD_MARK As String = " + lookup fix"
+
+
 '---------------------------------------------------------------------------------------
 ' Procedure : GetVCSVersion
 ' Author    : Adam Waller

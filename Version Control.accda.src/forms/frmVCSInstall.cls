@@ -150,7 +150,7 @@ Private Sub Form_Load()
     Translation.ApplyTo Me
 
     ' Display version (better performance than bound control)
-    lblVersion.Caption = T("Version {0}", var0:=GetVCSVersion())
+    lblVersion.Caption = T("Version {0}", var0:=GetVCSVersion()) & LOCAL_BUILD_MARK
 
     With GetInstallSettings
         chkAddTrustedLocation = .blnTrustAddInFolder

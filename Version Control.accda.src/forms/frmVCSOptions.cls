@@ -94,7 +94,7 @@ End Sub
 Private Sub Form_Load()
 
     ' Set version label
-    lblVersion.Caption = GetVCSVersion
+    lblVersion.Caption = GetVCSVersion & LOCAL_BUILD_MARK
 
     ' Create working copy of options (loads defaults + saved defaults + project options)
     Set m_Options = New clsOptions

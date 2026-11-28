@@ -558,7 +558,7 @@ Public Sub Form_Load()
     Translation.ApplyTo Me
 
     ' Display version (better performance than bound control)
-    lblVersion.Caption = T("Version {0}", var0:=GetVCSVersion())
+    lblVersion.Caption = T("Version {0}", var0:=GetVCSVersion()) & LOCAL_BUILD_MARK
 
     SetStatusText T("Choose Action"), T("What would you like to do?"), _
         T("<strong><em>Export</em></strong> source to generate source files from the current database." & _
